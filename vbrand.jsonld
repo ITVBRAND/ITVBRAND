@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://vbrand.ru/#organization",
+  "name": "V-Brand",
+  "alternateName": "VBRAND",
+  "url": "https://vbrand.ru/",
+  "description": "Маркетинговое агентство V-Brand работает с компаниями из Ростова-на-Дону и других городов России. Основные направления — стратегический маркетинг, маркетинговая упаковка бизнеса, разработка сайтов и маркетинг под ключ.",
+  "sameAs": [
+    "https://github.com/ITVBRAND"
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Ростов-на-Дону"
+    },
+    {
+      "@type": "Country",
+      "name": "Россия"
+    }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "Обсуждение проектов",
+    "email": "hello@vbrand.ru",
+    "telephone": "+79286222622",
+    "url": "https://vbrand.ru/contacts/",
+    "availableLanguage": "ru"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Услуги V-Brand",
+    "url": "https://vbrand.ru/services/",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Стратегический маркетинг",
+          "description": "Анализ пути клиента, сегментация аудитории, позиционирование и выбор каналов продвижения.",
+          "url": "https://vbrand.ru/services/strategy-and-marketing/",
+          "provider": {
+            "@id": "https://vbrand.ru/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Маркетинговая упаковка бизнеса",
+          "description": "Формулировка предложения, фирменный стиль, презентации и материалы для продаж.",
+          "url": "https://vbrand.ru/package/",
+          "provider": {
+            "@id": "https://vbrand.ru/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Разработка сайтов",
+          "description": "Структура, тексты, дизайн и разработка лендингов, многостраничных сайтов и интернет-магазинов.",
+          "url": "https://vbrand.ru/services/digital/",
+          "provider": {
+            "@id": "https://vbrand.ru/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Маркетинг под ключ",
+          "description": "Комплексная работа над стратегией, упаковкой, сайтом и продвижением. Состав работ зависит от задачи компании.",
+          "url": "https://vbrand.ru/services/",
+          "provider": {
+            "@id": "https://vbrand.ru/#organization"
+          }
+        }
+      }
+    ]
+  },
+  "subjectOf": [
+    {
+      "@type": "WebPage",
+      "name": "О маркетинговом агентстве V-Brand",
+      "url": "https://vbrand.ru/about/",
+      "inLanguage": "ru"
+    },
+    {
+      "@type": "Article",
+      "name": "Finspace — маркетинговая стратегия",
+      "url": "https://vbrand.ru/cases/finspace-marketing/",
+      "inLanguage": "ru",
+      "author": {
+        "@id": "https://vbrand.ru/#organization"
+      }
+    },
+    {
+      "@type": "Article",
+      "name": "Finspace — разработка сайта на WordPress",
+      "url": "https://vbrand.ru/cases/finspace-site/",
+      "inLanguage": "ru",
+      "author": {
+        "@id": "https://vbrand.ru/#organization"
+      }
+    },
+    {
+      "@type": "Article",
+      "name": "Водоматика — ребрендинг производителя водоматов",
+      "url": "https://vbrand.ru/cases/vodomatika/",
+      "inLanguage": "ru",
+      "author": {
+        "@id": "https://vbrand.ru/#organization"
+      }
+    },
+    {
+      "@type": "Article",
+      "name": "Бадалов Хлеб — бренд для сети пекарен",
+      "url": "https://vbrand.ru/cases/badalov-bread/",
+      "inLanguage": "ru",
+      "author": {
+        "@id": "https://vbrand.ru/#organization"
+      }
+    },
+    {
+      "@type": "Article",
+      "name": "Trusted Transport Company — фирменный стиль логистической компании",
+      "url": "https://vbrand.ru/cases/trusted-transport-company/",
+      "inLanguage": "ru",
+      "author": {
+        "@id": "https://vbrand.ru/#organization"
+      }
+    }
+  ]
+}
